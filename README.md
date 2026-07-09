@@ -1,1 +1,146 @@
-BLOG POST
+# Blog Post Application - Templating with Jinja
+
+A Flask-based blogging application that demonstrates the power of **Jinja2 templating** for rendering dynamic web content. This project is part of the 100 Days Learning Challenge (Days 57-59) focused on mastering server-side templating.
+
+## 📋 Overview
+
+This application fetches blog posts from an external API and displays them using Jinja2 templates. It showcases practical templating features including:
+
+- **Template inheritance** - Efficient HTML structure reuse
+- **Dynamic content rendering** - Populating templates with Python data
+- **Control structures** - Loops and conditionals in templates
+- **Template variables** - Passing data from Flask routes to templates
+
+## ✨ Features
+
+- 🏠 **Home Page** - Display all available blog posts in a list view
+- 📖 **Individual Post Pages** - View detailed content for each blog post
+- 🎨 **Clean UI** - Static files for styling and assets
+- 🔗 **API Integration** - Fetches posts from an external API endpoint
+
+## 📁 Project Structure
+
+```
+.
+├── main.py              # Main Flask application
+├── post.py              # Post-related utilities (if needed)
+├── requirements.txt     # Python dependencies
+├── pyproject.toml       # Project configuration
+├── templates/           # Jinja2 HTML templates
+│   ├── index.html      # Home page template (all posts)
+│   └── post.html       # Individual post page template
+├── static/             # Static files (CSS, JS, images)
+└── README.md           # This file
+```
+
+## 🛠️ Installation
+
+### Prerequisites
+
+- Python 3.12 or higher
+- pip or uv package manager
+
+### Setup Steps
+
+1. **Clone or navigate to the repository:**
+   ```bash
+   cd "Day 57_59 - Templating With Jinja"
+   ```
+
+2. **Create and activate a virtual environment (optional but recommended):**
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+   Or with uv:
+   ```bash
+   uv sync
+   ```
+
+## 🚀 Running the Application
+
+Start the Flask development server:
+
+```bash
+python main.py
+```
+
+The application will run on `http://localhost:5000/`
+
+## 📚 Routes
+
+### GET `/`
+- **Description:** Display the home page with all blog posts
+- **Template:** `index.html`
+- **Response:** HTML page listing all available blog posts
+
+### GET `/post/<post_id>`
+- **Description:** Display a specific blog post
+- **Parameters:** `post_id` (integer) - The ID of the blog post
+- **Template:** `post.html`
+- **Response:** HTML page showing the detailed post content
+
+## 🔧 Dependencies
+
+- **Flask** (3.1.3+) - Web framework
+- **Jinja2** (3.1.6+) - Template engine
+- **Requests** (2.34.2+) - HTTP client for API calls
+- **Werkzeug** (3.1.8+) - WSGI utilities
+
+See `requirements.txt` for complete dependency list.
+
+## 📝 Key Learning Concepts
+
+This project demonstrates:
+
+1. **Jinja2 Template Syntax**
+   - Variable interpolation: `{{ variable }}`
+   - Control flow: `{% if %}, {% for %}`
+   - Template inheritance: `{% extends %}, {% block %}`
+
+2. **Flask Template Rendering**
+   - Using `render_template()` to pass data to templates
+   - Passing context variables from routes to templates
+
+3. **Dynamic Content**
+   - Fetching data from external APIs
+   - Rendering lists of items
+   - Conditional rendering based on data
+
+## 🌐 API Data Source
+
+Blog posts are fetched from: `https://api.npoint.io/1d8094710f94e849c041`
+
+The API returns a JSON array of blog post objects.
+
+## 🔍 Example Usage
+
+1. Visit `http://localhost:5000/` to see all blog posts
+2. Click on any post or visit `http://localhost:5000/post/1` to view an individual post
+3. The Jinja2 templates dynamically render the content based on the post data
+
+## 📖 Learning Resources
+
+- [Flask Documentation](https://flask.palletsprojects.com/)
+- [Jinja2 Documentation](https://jinja.palletsprojects.com/)
+- [100 Days of Python](https://github.com/Rishi-59/100Days-of-Python)
+
+## 💡 Notes
+
+- The application runs in debug mode for development
+- API calls are made on each route request (consider caching for production)
+- Template structure allows for easy extension with additional features
+
+## 👨‍💻 Author
+
+Part of the 100 Days of Code Learning Challenge by Rishi-59
+
+---
+
+**Learning Focus:** Days 57-59 - Mastering Jinja2 Templating Engine in Flask

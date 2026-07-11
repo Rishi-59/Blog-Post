@@ -22,7 +22,7 @@ This application fetches blog posts from an external API and displays them using
 
 ```
 .
-├── main.py              # Main Flask application
+├── server.py            # Main Flask application
 ├── post.py              # Post-related utilities (if needed)
 ├── requirements.txt     # Python dependencies
 ├── pyproject.toml       # Project configuration
@@ -68,7 +68,7 @@ This application fetches blog posts from an external API and displays them using
 Start the Flask development server:
 
 ```bash
-python main.py
+python server.py
 ```
 
 The application will run on `http://localhost:5000/`
@@ -115,7 +115,7 @@ This project demonstrates:
 
 ## 🌐 API Data Source
 
-Blog posts are fetched from: `https://api.npoint.io/1d8094710f94e849c041`
+Blog posts are fetched from: `https://api.npoint.io/674f5423f73deab1e9a7`
 
 The API returns a JSON array of blog post objects.
 
